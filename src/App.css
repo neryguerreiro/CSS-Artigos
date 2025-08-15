@@ -1,0 +1,79 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/** Meu CSS*/
+
+article{
+  background: #e3f2fd; /* azul claro */
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.12);
+  padding: 2rem;
+  min-width: 220px;
+  height: auto;
+  color: #263238; /* azul escuro */
+  border: 1px solid #90caf9; /* azul frio */
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+article h2{
+  color: #1976d2; /* azul frio */
+}
+
+.ler-mais{
+  align-self: flex-end;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1.2rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+  margin-top: 1rem;
+}
+
+.ler-mais:hover {
+  background: #1565c0;
+}
